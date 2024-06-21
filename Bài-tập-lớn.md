@@ -13,10 +13,57 @@ Trong bối cảnh kinh tế thị trường hiện nay, việc mỗi công ty, 
 (sequence diagram, activity diagram...)
 
 # Database:
-(6 bước)
-
-# Analysis
 1. Thông tin cá nhân (Entity), gồm thuộc tính, trường gì (Fields, properties)
+
+Các thực thể và các trường của chúng như sau:
+Bảng admin : Chứa thông tin về tài khoản quản trị viên , mật khẩu , tài khoản và lv quản lý
+
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/ffa5a0e9-3e7e-4c13-b07d-90bb54963fa9)
+
+Bảng cart_item : Chứa các thông tin sản phẩm mà người dùng đã thêm vào giỏ
+
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/c59db506-7e19-4397-8b19-fc245eea85e6)
+
+Bảng companies : Chứa các thông tin về công ty cung cấp điện thoại (mobile phone)
+
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/f728f590-a1e0-4d23-af71-5c4fd88e9e05)
+
+Bảng companies1 : Chứa các thông tin về công ty cung cấp máy tính (laptop)
+
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/e0d8e3cf-eab3-4e7c-bb94-6d44109191de)
+
+Bảng companies2 : Chứa các thông tin về công ty cung cấp máy tính bảng (tablet)
+
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/3606a0ff-ae87-4458-9eaf-6fdb7e04fd26)
+
+Bảng news : Chứa các thông tin về tin tức, nội dung.
+
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/f8e6609e-4d8e-4333-b443-19d23679908b)
+
+Bảng product : Chứa các thông tin về sản phẩm điện thoại (mobile phone)
+
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/ceb44437-5f12-4b22-805d-142ca1ce813c)
+
+Bảng product1 : Chứa các thông tin về sản phẩm máy tính (laptop)
+
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/07b44fdb-589a-4f42-a80a-a701c6515352)
+
+Bảng product2 : Chứa các thông tin về sản phẩm máy tính bảng (tablet)
+
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/3a12e091-491d-4c11-a472-5cfc4b39b87a)
+
+Bảng user : Chứa thông tin về tài khoản người dùng
+
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/ffddf3f4-0897-4800-bcc2-370862bd185e)
+
+Bảng oders : Chứa các thông tin sản phảm của đơn hàng
+
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/3c068bc5-13de-474e-898a-5d174e796e01)
+
+Bảng oders_item : Chứa các thông tin người dùng địa chỉ giao hàng và các thông số chi tiết sản phẩm của đơn hàng
+
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/9681b450-3f69-48d5-9ee7-f2537a64cb3f)
+
 2. Quan hệ giữa các thực thể
 3. Xác định các trường khóa của các thực thể
 4. Xác định các miền giá trị cho các trường

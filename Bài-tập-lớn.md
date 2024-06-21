@@ -26,19 +26,19 @@ Bảng cart_item : Chứa các thông tin sản phẩm mà người dùng đã t
 
 Bảng companies : Chứa các thông tin về công ty cung cấp điện thoại (mobile phone)
 
-![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/f728f590-a1e0-4d23-af71-5c4fd88e9e05)
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/3cf6ac5a-63e1-4f12-a3ed-4aaf065fb8d1)
 
 Bảng companies1 : Chứa các thông tin về công ty cung cấp máy tính (laptop)
 
-![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/e0d8e3cf-eab3-4e7c-bb94-6d44109191de)
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/4755886d-2bd8-4ba9-bee9-50e6af8ec135)
 
 Bảng companies2 : Chứa các thông tin về công ty cung cấp máy tính bảng (tablet)
 
-![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/3606a0ff-ae87-4458-9eaf-6fdb7e04fd26)
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/b984ac51-e70c-4fe6-9270-5a3bde33e5a8)
 
 Bảng news : Chứa các thông tin về tin tức, nội dung.
 
-![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/f8e6609e-4d8e-4333-b443-19d23679908b)
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/d3012412-4059-4bf6-b24c-00e7d8481e26)
 
 Bảng product : Chứa các thông tin về sản phẩm điện thoại (mobile phone)
 
@@ -62,7 +62,7 @@ Bảng oders : Chứa các thông tin sản phảm của đơn hàng
 
 Bảng oders_item : Chứa các thông tin người dùng địa chỉ giao hàng và các thông số chi tiết sản phẩm của đơn hàng
 
-![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/9681b450-3f69-48d5-9ee7-f2537a64cb3f)
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/e25f2774-e86f-4092-b92f-d07daa54bc0f)
 
 2. Quan hệ giữa các thực thể
 3. Xác định các trường khóa của các thực thể

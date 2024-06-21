@@ -71,10 +71,40 @@ Bảng oders_item : Chứa các thông tin người dùng địa chỉ giao hàn
 ![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/e25f2774-e86f-4092-b92f-d07daa54bc0f)
 
 2. Quan hệ giữa các thực thể
+
++ companies liên kết với product1 qua companyId
++ companies1 liên kết với product1 qua companyId
++ companies2 liên kết với product2 qua companyId
++ product1 liên kết với orders qua orders_id và cart_items qua cart_items_id
++ product2 liên kết với orders qua orders_id và cart_items qua cart_items_id
++ product liên kết với orders qua orders_id và cart_items qua cart_items_id
++ users liên kết với cart_items qua cart_items_id và orders qua orders_id
++ orders liên kết với order_items qua order_items_id
++ cart_items liên kết với users qua user_id
++ order_items liên kết với orders qua order_id
 3. Xác định các trường khóa của các thực thể
++ companies: id (PRIMARY KEY)
++ companies1: id (PRIMARY KEY)
++ companies2: id (PRIMARY KEY)
++ admin: id (PRIMARY KEY)
++ news: id (PRIMARY KEY)
++ product1: masp (PRIMARY KEY)
++ product2: masp (PRIMARY KEY)
++ product: masp (PRIMARY KEY)
++ users: id (PRIMARY KEY)
++ orders: id (PRIMARY KEY)
++ order_items: id (PRIMARY KEY)
++ cart_items: id (PRIMARY KEY)
 4. Xác định các miền giá trị cho các trường
++ INT: Số nguyên
++ VARCHAR(x): Chuỗi ký tự có độ dài tối đa x
+BLOB và LONGBLOB: Dữ liệu nhị phân
+DATETIME: Ngày và giờ
+TEXT: Chuỗi ký tự dài
 5. Chuẩn hóa CSDL, 3NF
-6. Sử dụng hệ quản lý CSDL để xây dựng thực thể, thuộc tính, liên hệ
+Đảm bảo mỗi bảng chỉ chứa các thuộc tính liên quan đến thực thể của nó.
+Đảm bảo mỗi thuộc tính không khóa phụ thuộc hoàn toàn vào khóa chính.
+Đảm bảo không có thuộc tính không khóa nào phụ thuộc bắc cầu vào khóa chính.
 
 # Web Developments:
 1. Technologies

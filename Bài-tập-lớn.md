@@ -6,10 +6,6 @@ Trong bối cảnh kinh tế thị trường hiện nay, việc mỗi công ty, 
 
 # UML project
 
-Bảng chú thích thuật ngữ 
-
-![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/69b74f6e-5d96-4103-a350-394818be3828)
-
 1. Sơ đồ cấu trúc (Structural Diagram)
 
 ![cautruc drawio](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/73d27a73-d993-4b8f-bbd3-7efb8cca6f1d)
@@ -18,6 +14,11 @@ Bảng chú thích thuật ngữ
 (sequence diagram, activity diagram...)
 
 # Database:
+
+Bảng chú thích thuật ngữ 
+
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/69b74f6e-5d96-4103-a350-394818be3828)
+
 1. Thông tin cá nhân (Entity), gồm thuộc tính, trường gì (Fields, properties)
 
 Các thực thể và các trường của chúng như sau:

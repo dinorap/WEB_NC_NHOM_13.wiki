@@ -4,22 +4,36 @@ Nội dung: Xây dựng website giới thiệu và đặt hàng thiết bị đi
 
 Trong bối cảnh kinh tế thị trường hiện nay, việc mỗi công ty, cửa hàng hay thậm chí cá nhân có một hoặc nhiều trang web là điều không còn xa lạ. Sự phát triển mạnh mẽ của internet và thương mại điện tử đã biến việc tạo ra một trang web trở thành một phần quan trọng trong việc kết nối và tương tác với khách hàng, mở rộng doanh nghiệp và tiếp cận thị trường toàn cầu. Tuy nhiên, việc xây dựng một trang web chỉ là bước đầu. Quá trình khai khác dữ liệu từ các trang web này để biến chúng thành thông tin hữu ích và giúp đưa ra quyết định chiến lược là một thách thức mới mẻ và hứa hẹn. Điều này đặc biệt quan trọng trong lĩnh vực bán hàng trực tuyến, nơi thông tin về sản phẩm, giá cả và người dùng có giá trị lớn. Chính vì lý do này, em đã chọn đề tài "Xây dựng website bán điện thoại – Mobile Store" - Trang web này không chỉ giúp người tiêu dùng dễ dàng tìm kiếm, so sánh và mua sắm các sản phẩm điện thoại, mà còn mang lại giá trị thông qua việc phân tích dữ liệu và cải thiện trải nghiệm mua sắm.
 
-# UML project
+# UML project: 
 
-1. Sơ đồ cấu trúc (Structural Diagram)
+# 1. Sơ đồ cấu trúc (Structural Diagram)
 
 ![cautruc drawio](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/73d27a73-d993-4b8f-bbd3-7efb8cca6f1d)
 
-2. Sơ đồ chi tiết (Behavioral Diagram)
-(sequence diagram, activity diagram...)
+# 2. Sơ đồ Chức năng 
 
-# Database:
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/3f498a0e-9c02-4c84-a943-07924eeabb79)
 
-Bảng chú thích thuật ngữ 
+# 3. Sơ đồ Usecase tổng quát 
+
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/83e48e50-3b7a-49ce-9eab-f61df73a3f4d)
+
+# 4. Sơ đồ Use Case phân rã 
+# 4.1 Sơ đồ Use Case người dùng
+
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/06cfd600-65e2-466b-beed-56e67997b3b1)
+
+# 4.1 Sơ đồ Use Case quản trị viên
+
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/7033e363-ca5b-473d-83fc-4259d48fbd6f)
+
+# DATABASE:
+
+# Bảng chú thích thuật ngữ 
 
 ![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/69b74f6e-5d96-4103-a350-394818be3828)
 
-1. Thông tin cá nhân (Entity), gồm thuộc tính, trường gì (Fields, properties)
+# 1. Thông tin cá nhân (Entity), gồm thuộc tính, trường gì (Fields, properties)
 
 Các thực thể và các trường của chúng như sau:
 Bảng admin : Chứa thông tin về tài khoản quản trị viên , mật khẩu , tài khoản và lv quản lý
@@ -70,7 +84,7 @@ Bảng oders_item : Chứa các thông tin người dùng địa chỉ giao hàn
 
 ![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/e25f2774-e86f-4092-b92f-d07daa54bc0f)
 
-2. Quan hệ giữa các thực thể
+# 2. Quan hệ giữa các thực thể
 
 + companies liên kết với product1 qua companyId
 + companies1 liên kết với product1 qua companyId
@@ -82,7 +96,8 @@ Bảng oders_item : Chứa các thông tin người dùng địa chỉ giao hàn
 + orders liên kết với order_items qua order_items_id
 + cart_items liên kết với users qua user_id
 + order_items liên kết với orders qua order_id
-3. Xác định các trường khóa của các thực thể
+
+# 3. Xác định các trường khóa của các thực thể
 + companies: id (PRIMARY KEY)
 + companies1: id (PRIMARY KEY)
 + companies2: id (PRIMARY KEY)
@@ -95,7 +110,8 @@ Bảng oders_item : Chứa các thông tin người dùng địa chỉ giao hàn
 + orders: id (PRIMARY KEY)
 + order_items: id (PRIMARY KEY)
 + cart_items: id (PRIMARY KEY)
-4. Xác định các miền giá trị cho các trường
+
+# 4. Xác định các miền giá trị cho các trường
 + INT: Số nguyên
 + VARCHAR(x): Chuỗi ký tự có độ dài tối đa x
 + BLOB và LONGBLOB: Dữ liệu nhị phân
@@ -107,7 +123,7 @@ Bảng oders_item : Chứa các thông tin người dùng địa chỉ giao hàn
 + Đảm bảo không có thuộc tính không khóa nào phụ thuộc bắc cầu vào khóa chính.
 
 # Web Developments:
-1. Công nghệ phát triển web
+# 1. Công nghệ phát triển web
 
 Front end:
 + JavaScript - Ngôn ngữ lập trình cho phép tương tác trực tiếp trên trình duyệt của người dùng.
@@ -128,10 +144,10 @@ Database:
 Các công nghệ bổ sung : 
 SweetAlert2, Live chat, AI Chat được sử dụng làm thành phần bổ sung trong giao diện người dùng hoặc tích hợp vào hệ thống để tăng cường trải nghiệm người dùng và chăm sóc khách hàng.
 
-2. Chức năng chính
+# 2. Chức năng chính
 2.1 Chức năng Đăng ký - Đăng nhập & Quên mật khẩu
 
-Người dùng muốn đặt hàng mua hàng ,quản lý thông tin của mình thì đầu tiên phải có tài khoản của mình và tại giao diện đăng ký người dùng nhập đầy đủ toàn bộ các thông tin và đúng định dạng thì mới có thể đăng ký sau khi hoàn thành ấn đăng ký tài khoản của bạn sẽ được tạo và được tự động đăng nhập vào tài khoản của mình và mật khẩu của bạn sẽ được bảo mật bằng hàm băng sha256 g
+Người dùng muốn đặt hàng mua hàng ,quản lý thông tin của mình thì đầu tiên phải có tài khoản của mình và tại giao diện đăng ký người dùng nhập đầy đủ toàn bộ các thông tin và đúng định dạng thì mới có thể đăng ký sau khi hoàn thành ấn đăng ký tài khoản của bạn sẽ được tạo và được tự động đăng nhập vào tài khoản của mình và mật khẩu của bạn sẽ được bảo mật bằng hàm băng sha256 
 
 ![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/95d901af-130f-4d3c-934f-b2166860e411)
 

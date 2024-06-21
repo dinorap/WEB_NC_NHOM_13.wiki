@@ -22,7 +22,7 @@ Bảng admin : Chứa thông tin về tài khoản quản trị viên , mật kh
 
 Bảng cart_item : Chứa các thông tin sản phẩm mà người dùng đã thêm vào giỏ
 
-![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/c59db506-7e19-4397-8b19-fc245eea85e6)
+![image](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/cdae5ce1-f43b-443b-96d9-36c02fedb798)
 
 Bảng companies : Chứa các thông tin về công ty cung cấp điện thoại (mobile phone)
 

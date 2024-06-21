@@ -113,6 +113,7 @@ Front end:
 + JavaScript - Ngôn ngữ lập trình cho phép tương tác trực tiếp trên trình duyệt của người dùng.
 + Bootstrap - Framework CSS và JavaScript giúp thiết kế và phát triển giao diện người dùng web một cách nhanh chóng và dễ dàng.
 + Owl Carousel - Thư viện JavaScript cho phép tạo các slideshow và carousel trên trang web.
++ HTML - là ngôn ngữ đánh dấu chuẩn được sử dụng để xây dựng và hiển thị các trang web trên Internet.
 
 Back end:
 + PHP - Ngôn ngữ lập trình dùng để phát triển các ứng dụng web động chạy phía máy chủ.

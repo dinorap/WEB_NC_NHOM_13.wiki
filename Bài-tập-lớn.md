@@ -98,19 +98,35 @@ Bảng oders_item : Chứa các thông tin người dùng địa chỉ giao hàn
 4. Xác định các miền giá trị cho các trường
 + INT: Số nguyên
 + VARCHAR(x): Chuỗi ký tự có độ dài tối đa x
-BLOB và LONGBLOB: Dữ liệu nhị phân
-DATETIME: Ngày và giờ
-TEXT: Chuỗi ký tự dài
++ BLOB và LONGBLOB: Dữ liệu nhị phân
++ DATETIME: Ngày và giờ
++ TEXT: Chuỗi ký tự dài
 5. Chuẩn hóa CSDL, 3NF
-Đảm bảo mỗi bảng chỉ chứa các thuộc tính liên quan đến thực thể của nó.
-Đảm bảo mỗi thuộc tính không khóa phụ thuộc hoàn toàn vào khóa chính.
-Đảm bảo không có thuộc tính không khóa nào phụ thuộc bắc cầu vào khóa chính.
++ Đảm bảo mỗi bảng chỉ chứa các thuộc tính liên quan đến thực thể của nó.
++ Đảm bảo mỗi thuộc tính không khóa phụ thuộc hoàn toàn vào khóa chính.
++ Đảm bảo không có thuộc tính không khóa nào phụ thuộc bắc cầu vào khóa chính.
 
 # Web Developments:
-1. Technologies
+1. Công nghệ phát triển web
+
 Front end:
++ JavaScript - Ngôn ngữ lập trình cho phép tương tác trực tiếp trên trình duyệt của người dùng.
++ Bootstrap - Framework CSS và JavaScript giúp thiết kế và phát triển giao diện người dùng web một cách nhanh chóng và dễ dàng.
++ Owl Carousel - Thư viện JavaScript cho phép tạo các slideshow và carousel trên trang web.
+
 Back end:
++ PHP - Ngôn ngữ lập trình dùng để phát triển các ứng dụng web động chạy phía máy chủ.
++ Codeigniter 4 - Framework PHP giúp xây dựng và phát triển các ứng dụng web một cách nhanh chóng và bảo mật.
++ Emailjs - Dịch vụ gửi email từ các ứng dụng web hoặc trang web.
+
 Database:
++ Mã hóa SHA256 - Thuật toán băm an toàn dùng để mã hóa dữ liệu và kiểm tra tính toàn vẹn.
++ Local Storage - Cơ chế lưu trữ dữ liệu cục bộ trong trình duyệt web.
++ Ajax - Kỹ thuật sử dụng JavaScript để trao đổi dữ liệu với máy chủ và cập nhật nội dung trang web mà không cần tải lại toàn bộ trang.
+
+Các công nghệ bổ sung : 
+SweetAlert2, Live chat, AI Chat được sử dụng làm thành phần bổ sung trong giao diện người dùng hoặc tích hợp vào hệ thống để tăng cường trải nghiệm người dùng và chăm sóc khách hàng.
+
 2. Chức năng chính
 2.1 Chức năng Đăng ký - Đăng nhập & Quên mật khẩu
 

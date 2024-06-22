@@ -12,6 +12,10 @@ https://mobliestore88.000webhostapp.com/
 
 Trong bối cảnh kinh tế thị trường hiện nay, việc mỗi công ty, cửa hàng hay thậm chí cá nhân có một hoặc nhiều trang web là điều không còn xa lạ. Sự phát triển mạnh mẽ của internet và thương mại điện tử đã biến việc tạo ra một trang web trở thành một phần quan trọng trong việc kết nối và tương tác với khách hàng, mở rộng doanh nghiệp và tiếp cận thị trường toàn cầu. Tuy nhiên, việc xây dựng một trang web chỉ là bước đầu. Quá trình khai khác dữ liệu từ các trang web này để biến chúng thành thông tin hữu ích và giúp đưa ra quyết định chiến lược là một thách thức mới mẻ và hứa hẹn. Điều này đặc biệt quan trọng trong lĩnh vực bán hàng trực tuyến, nơi thông tin về sản phẩm, giá cả và người dùng có giá trị lớn. Chính vì lý do này, em đã chọn đề tài "Xây dựng website bán điện thoại – Mobile Store" - Trang web này không chỉ giúp người tiêu dùng dễ dàng tìm kiếm, so sánh và mua sắm các sản phẩm điện thoại, mà còn mang lại giá trị thông qua việc phân tích dữ liệu và cải thiện trải nghiệm mua sắm.
 
+# Bảng kế hoạch chi tiết
+
+![asc](https://github.com/dinorap/WEB_NC_NHOM_13/assets/94616528/ee8d0967-2315-46f6-a082-19c7010cc6bc)
+
 # UML project: 
 
 # 1. Sơ đồ cấu trúc (Structural Diagram)
